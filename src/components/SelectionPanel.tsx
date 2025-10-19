@@ -33,7 +33,7 @@ export const SelectionPanel: React.FC<SelectionPanelProps> = ({ onSelectN }) => 
         aria-controls="overlay_panel"
       />
       <OverlayPanel ref={op} id="overlay_panel">
-        <div className="flex flex-column gap-3 p-3 w-15rem">
+        <div className="flex flex-column gap-3 p-fluid p-3 w-16rem">
           <label htmlFor="numToSelect" className="font-bold block mb-2">
             Items to Select
           </label>
