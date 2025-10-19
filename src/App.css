@@ -1,0 +1,14 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  padding: 20px;
+  color: #282c34;
+}
+
+.p-error {
+  color: #f44336;
+  padding: 1rem;
+  font-weight: bold;
+}
